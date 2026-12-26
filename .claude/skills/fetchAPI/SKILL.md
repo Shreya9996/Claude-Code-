@@ -3,7 +3,7 @@ name: fetchAPI
 description: Fetches data from APIs and handles responses. Use when interacting with external APIs or retrieving data from web services.
 ---
 
-## Usage
+## Usage 
 
 ### Step-1: Pick the python environment
 Before you start, make sure to pick the python environment in which you want to run the code. You can run/install dependencies using my '.venv' environment which is located at "C:\ClaudeCode\.venv"
